@@ -35,7 +35,7 @@ function listarLivros() {
 // FUNÇÃO PARA BUSCAR LIVRO PELO TÍTULO
 function buscarLivroPorTitulo(titulo) {
   const livro = livros.find((l) => l.titulo.toLowerCase() === titulo.toLowerCase());
-  if (livro) console.table([livro]);
+  if (livro) console.log([livro]);
   else console.log(`\nNenhum livro encontrado com o título "${titulo}".`);
 }
 
@@ -81,7 +81,7 @@ function ordenarLivrosPorAno(ordem = "crescente") {
   const ordenados = [...livros].sort((a, b) =>
     ordem === "crescente" ? a.ano - b.ano : b.ano - a.ano
   );
-  console.table(ordenados);
+  console.log(ordenados);
 }
 
 // FUNÇÃO PARA LISTAR TODOS OS LIVROS DISPONÍVEIS
